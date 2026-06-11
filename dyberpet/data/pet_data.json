@@ -1,0 +1,24 @@
+{
+    "打灰": {
+        "HP": 200,
+        "HP_tier": 3,
+        "FV": 0,
+        "FV_lvl": 0,
+        "fv_sys_ver": "v2",
+        "items": {},
+        "coins": 0,
+        "days": 1,
+        "last_opened": "2026-6-11"
+    },
+    "花椒": {
+        "HP": 200,
+        "HP_tier": 3,
+        "FV": 0,
+        "FV_lvl": 0,
+        "fv_sys_ver": "v2",
+        "items": {},
+        "coins": 0,
+        "days": 1,
+        "last_opened": "2026-6-11"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "pfp": "pfp.png",
+    "petName": "打灰",
+    "coverImages": ["cover1.png"],
+    "intro": "我叫打灰~我的爸爸是余歌，我的妈妈是松鼠",
+    "author": {
+        "name": "爱松鼠的余歌",
+        "pfp": "zyt.jpg",
+        "frameColor": "#FFFFFF",
+        "infos": "爱松鼠的余歌"
+   }
+}

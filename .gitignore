@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# Virtual environments
+.conda/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime data
+/data/
+data/pipeline/
+
+# Temporary files
+temp/
+*.tmp
+*.log
+
+# Large files
+models/
+*.pth
+*.mp4
+*.avi
+*.mov
+
+# Claude Code local config
+.claude/
+.playwright-mcp/
+.superpowers/
+
+# Raw video assets
+assets/videos_raw/
+
+# Generated sprites (can be regenerated)
+生图素材/
+视频生成/
+
+# Installer packages (upload via GitHub Releases, not in repo)
+# 安装包/  # 如果想在仓库里保留安装包，取消这行注释

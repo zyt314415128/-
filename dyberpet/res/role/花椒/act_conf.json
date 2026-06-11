@@ -1,0 +1,178 @@
+{
+  "stand": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "stand_pause": {
+    "images": "stand",
+    "act_num": 150,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 34
+  },
+  "default": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "up": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "down": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "left": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "right": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "left_walk": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "right_walk": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "drag_start": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "drag_loop": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "drag": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "prefall": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "fall": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "fall_loop": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "land_bounce": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "land_stay": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "land": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "on_floor": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "onfloor": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "fallasleep_onset": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "fallasleep_loop": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "fallasleep_wake": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2,
+    "frame_start": 33,
+    "frame_end": 40
+  },
+  "click": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2
+  },
+  "Default": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2
+  },
+  "dyber_follow_x": {
+    "images": "stand",
+    "act_num": 1,
+    "frame_refresh": 0.2
+  }
+}

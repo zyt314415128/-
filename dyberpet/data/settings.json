@@ -1,0 +1,25 @@
+{
+    "gravity": 0.1,
+    "set_fall": true,
+    "fixdragspeedx": 1.0,
+    "fixdragspeedy": 1.0,
+    "usertag_dict": {},
+    "scale_dict": {
+        "打灰": 1.0,
+        "花椒": 1.0
+    },
+    "minipet_scale": {},
+    "volume": 0.5,
+    "on_top_hint": true,
+    "toaster_on": true,
+    "bubble_on": true,
+    "default_pet": "打灰",
+    "defaultAct": {
+        "打灰": null,
+        "花椒": null
+    },
+    "language_code": "zh_CN",
+    "themeColor": null,
+    "auto_lock": false,
+    "poop_enabled": true
+}

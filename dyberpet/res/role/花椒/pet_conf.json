@@ -1,0 +1,62 @@
+{
+    "width": 64,
+    "height": 64,
+    "scale": 3.0,
+    "interact_speed": 0.02,
+    "default": "stand",
+    "up": "stand",
+    "down": "stand",
+    "left": "stand",
+    "right": "stand",
+    "drag_start": "stand",
+    "drag": "stand",
+    "fall": "stand",
+    "fall_loop": "stand",
+    "on_floor": "stand",
+    "focus": "stand",
+    "patpat": "stand",
+    "random_act": [
+        {
+            "name": "站立",
+            "act_list": [
+                "stand",
+                "stand_pause"
+            ],
+            "act_prob": 1.0,
+            "act_type": [2, 0]
+        },
+        {
+            "name": "onfloor",
+            "act_list": ["stand"],
+            "act_prob": 0,
+            "act_type": [-1, -1]
+        },
+        {
+            "name": "default",
+            "act_list": ["stand"],
+            "act_prob": 0,
+            "act_type": [-1, -1]
+        },
+        {
+            "name": "click",
+            "act_list": ["stand"],
+            "act_prob": 0,
+            "act_type": [-1, -1]
+        },
+        {
+            "name": "Default",
+            "act_list": ["stand"],
+            "act_prob": 0,
+            "act_type": [-1, -1]
+        },
+        {
+            "name": "dyber_follow_x",
+            "act_list": ["stand"],
+            "act_prob": 0,
+            "act_type": [-1, -1]
+        }
+    ],
+    "accessory_act": [],
+    "item_favorite": {},
+    "item_dislike": {}
+}
